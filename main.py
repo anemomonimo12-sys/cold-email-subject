@@ -1,10 +1,10 @@
 import os
 
 ENTRY = (
-    "Formula: [Name], [specific leak you spotted] is costing "
-    "[company] [$ lost/week]; worth a 2-min fix?\n"
-    "Example: Maya, $9 shipping at checkout is costing "
-    "Northwind ~$4,200/week; worth a 2-min fix?\n"
+    "Formula: [Name], [step + surprise you spotted] is costing "
+    "[company] ~[$]/week; want the 2-min fix?\n"
+    "Example: Maya, last-step $9 shipping surprise at checkout is costing "
+    "Northwind ~$4,200/week; want the 2-min fix?\n"
 )
 
 
